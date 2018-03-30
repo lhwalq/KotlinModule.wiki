@@ -19,13 +19,17 @@ Kotlin模块化开发框架：
 
 ***
 
+<br>
 整理好的第一版框架，之后以此框架进行开发并不断完善，目前尚未在实际项目中使用，放入具体应用场景可能会有问题。
-
+<br>
 
 ***
 
+<br>
 觉得对你有帮助可以愉快的赞赏下我，不要太多哦~
-![](http://btlearn.com/wp-content/uploads/2018/03/xxxx.jpg)
+<br>
+<img src="http://btlearn.com/wp-content/uploads/2018/03/xxxx.jpg" width="30%" height="30%">
+<br>
 
 ***
 
