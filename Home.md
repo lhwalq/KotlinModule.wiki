@@ -24,4 +24,5 @@ Kotlin模块化开发框架：
 
 ***
 
-
+觉得对你有帮助可以愉快的赞赏下我，不要太多哦~
+![](http://btlearn.com/wp-content/uploads/2018/03/xxxx.jpg)
