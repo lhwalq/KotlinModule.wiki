@@ -1,4 +1,4 @@
-Kotlin模块化开发框架：
+Kotlin模块化MVP开发框架：
 1. Lib_Base基类库；
 2. Lib_App应用层；
 3. Base_Download项目基类层；
